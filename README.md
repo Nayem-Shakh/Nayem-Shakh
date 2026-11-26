@@ -12,7 +12,7 @@ I spent 2 years at Augmedix (now Commure) working with U.S. clinicians on their 
 
 **[Medicare Claims Analysis in PostgreSQL](https://github.com/Nayem-Shakh/Medicare-Claims-SQL-Analysis)**
 CMS synthetic Medicare claims (116K beneficiaries, 857K claims) loaded into a keyed PostgreSQL schema, with 24 SQL queries on cost, chronic conditions, readmissions and data quality. A few results: diabetic beneficiaries cost 4.6x more than non-diabetics, 11% of people account for about 60% of spending, and 10.1% of admissions are followed by another within 30 days.
-`PostgreSQL` `DBeaver` `CTEs` `EXISTS` `window functions` `matplotlib`
+`PostgreSQL` `DBeaver` `joins` `CTEs` `CASE` `data quality checks`
 
 **[Hospital Management System: SQL Data Analysis](https://github.com/Nayem-Shakh/Hospital-Management-System-SQL-Data-Analysis)**
 Patients, doctors, appointments, treatments and billing. Questions from finance, HR, marketing and operations, answered in SQL. The main lesson for me: a query can run fine and still be wrong if the join goes through the wrong path.
